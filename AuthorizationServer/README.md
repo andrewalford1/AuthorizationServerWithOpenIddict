@@ -1,0 +1,1 @@
+Check https://localhost:7134/.well-known/openid-configuration [https://localhost:7134/.well-known/openid-configuration](https://localhost:5001/.well-known/openid-configuration) to ensure that OpenIddict is properly configured.
